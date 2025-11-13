@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./personajes.html"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="./recursos/logo.png" alt="Dragon Ball Z Logo" class="logo-image">
+        </div>
+
+        <div id="loading" class="loading">Cargando personajes...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        <div id="characters" class="characters-grid"></div>
+        
+        <div id="pagination" class="pagination" style="display: none;">
+            <button id="prevBtn" onclick="changePage(-1)">← Anterior</button>
+            <span id="pageInfo" class="page-info"></span>
+            <button id="nextBtn" onclick="changePage(1)">Siguiente →</button>
+        </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
